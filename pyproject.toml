@@ -4,10 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "omnicmd-engine"
-version = "0.1.0"
-description = "High-performance, zero-latency fuzzy command palette and action graph engine with hierarchical fuzzy score filtering, undo-tree transactions, and keyboard shortcut graph compiler in Python/Rust."
+version = "0.2.0"
+description = "Fuzzy command palette and action graph engine with hierarchical score filtering and category search."
 readme = "README.md"
 authors = [{ name = "Ayush Kandwal (Sunzzx)", email = "ayushkandwal2007@gmail.com" }]
 license = { text = "MIT" }
 requires-python = ">=3.9"
 dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
